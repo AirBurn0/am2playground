@@ -181,3 +181,7 @@ am2pg.armorset.moonlightHide.name=Night of Nights
 am2pg.armorset.moonlightHide.desc=30% less Mana cost on Mana Tools and Rods|Increased proficiency with Magical Rods|Increases efficiency of AM2 spells
 am2pg.armorset.sunstoneAlloy.name=Sunshine Radiance
 am2pg.armorset.sunstoneAlloy.desc=20% less Mana cost on Mana Tools and Rods|Increases efficiency of AM2 spells|Extra damage for Burnout
+
+# special thanks
+am2pg.gui.blockedSpell=Contingency: Tick is enabled on every server, otherwise I suggest removing AM2PG from modpack.
+am2pg.progress.blockedSpell=Contingency: Tick is enabled on every server!!!! CHAOS CHAOS!!!

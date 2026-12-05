@@ -6,6 +6,7 @@ am2.spell.missile=Missile
 am2.spell.they=They
 am2.spell.distant=Distant
 am2.spell.spray=Spray
+am2.spell.netherfeather=Nether Feather
 am2.spell.contingency_tick=Contingency: Tick
 am2.spell.contingency_delay=Contingency: Delay
 am2.spell.contingency_mana=Contingency: Mana
@@ -63,8 +64,9 @@ am2.spell.supremacy=Supremacy
 #talents
 am2.spell.manaregenarch=Archmage Mana Regen
 am2.spell.atronach=Atronach
-am2.spell.etheriuminjection=Etherium Injection
-am2.spell.etheriumchannels=Etherium Channels
+am2.spell.etheriumgathering=Etherium Gathering
+am2.spell.etheriumreconstruction=Etherium Reconstruction
+am2.spell.etheriumsoul=Etherium Soul
 am2.spell.advancedspellscribing=Advanced Spellscribing
 #chat
 am2.affinity.enderTPFailed=Oopsie...

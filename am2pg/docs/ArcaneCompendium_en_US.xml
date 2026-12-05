@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="iso-8859-1"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <compendium>
 	<shapes>
 		<shape id="Missile">
@@ -67,6 +67,25 @@
 				Spraying radius has no formal restrictions, but can be statistically increased by #5Radius#0 modifier, or manually focused.
 			</desc>
 			<modifiedBy>RADIUS,SPEED,GRAVITY,BOUNCE,DURATION,PIERCING,HOMING,TARGET_NONSOLID_BLOCKS</modifiedBy>
+		</shape>
+		<shape id="NetherFeather">
+			<name>Nether Feather</name>
+			<desc>
+				[#4CREATIVE ONLY TEST SUBJECT UNFINISHED ASS SPELL#0]
+				!l
+				Summons #11 (+ 1 for each #5Rune Procs)#0 'fake' familiars (don't count as summon actually) that will automatically cast next #5Spell Shape#0.
+				!l
+				But really interacts very poorly with everything that isn't #5Projectile#0 or similar.
+				!l
+				That's basically why I don't add every anime-based shape/component that was suggested.
+				!l
+				#4DO NOT EVEN TRY#0 to combine #5Formation#0 and #5Multiply#0 with this in any case. I REALLY MEAN IT!!!
+				!d
+				[WIP LORE]
+				!l
+				If you want a proper lore, it's better just right off play [Tale of Immortal].
+			</desc>
+			<modifiedBy>PROCS,DURATION,HOMING</modifiedBy>
 		</shape>
 		<shape id="Contingency_Tick">
 			<name>Contingency: Tick</name>
@@ -532,7 +551,7 @@
 			<name>Ethereal</name>
 			<desc>
 				Interdimensional sage's most-used modifier.
-				Make spells stronger in all dimensions, especially in the End, except the overworld, in which spells will be weakened.
+				Make spells stronger in all dimensions, especially in the #5End dimension#0, except the overworld, in which spells will be weakened.
 				!d
 				Maybe somehow related to Planeptune?
 			</desc>
@@ -621,19 +640,38 @@
 			<name>Atronach</name>
 			<desc>
 				Irreversibly changes the structure of your internal magical source, increasing its capacity tenfold.
+				!l
 				However, you will no longer be able to restore mana normally.
+				!p
+				Perhaps altering other elements of magical circulation will help to negate inability to restore mana.
 			</desc>
 		</talent>
-		<talent id="EtheriumChannels">
-			<name>Etherium Channels</name>
+		<talent id="EtheriumGathering">
+			<name>Etherium Gathering</name>
 			<desc>
-				Permanently changes the structure of your magic channels, allowing them to restore your magic reserve more efficiently when you are in #5Liquid Etherium#0.
+				Adapts your internal magical source for harvesting magical energy contained in #5Liquid Etherium#0.
+				!l
+				This result in permanent little expansion of your mana capacity, along with ability to gain Mana Regeneration effect while you submerged in #5Liquid Etherium#0.
+				!p
+				Maybe there is more effective way to gather powers from #5Liquid Etherium#0..?
 			</desc>
 		</talent>
-		<talent id="EtheriumInjection">
-			<name>Etherium Injection</name>
+		<talent id="EtheriumReconstruction">
+			<name>Etherium Reconstruction</name>
 			<desc>
-				Injecting #5Liquid Etherium#0 into your magical channels allows them to resonate with the #5Liquid Etherium#0 outside resulting #5Clarity#0 effect.
+				Permanently alters the structure of your magical channels and infuses them with #5Liquid Etherium#0; replaces the bonus given by Etherium Gathering.
+				!l
+				This allows you to permanently expand your mana capacity a little more, conjure spells more mana-efficient and resonate with magic while you submerged in #5Liquid Etherium#0, resulting #5Clarity#0 effect.
+				!p
+				Now that your magical potential is on par with that of the World itself, it is almost possible for you to break the restrictions of mana.
+			</desc>
+		</talent>
+		<talent id="EtheriumSoul">
+			<name>Etherium Soul</name>
+			<desc>
+				Becoming one with the #Etherium#0 itself; replaces the bonus given by Etherium Gathering.
+				!l
+				Allows to surpass 99-th magic level, as your magical potential is now, in essence, boundless.
 			</desc>
 		</talent>
 		<talent id="ManaRegenArch">
@@ -645,7 +683,7 @@
 				!l
 				This replaces the bonus given by Mana Regen Boost III.
 				!d
-				Who knows, maybe this will allow you to become the greatest archmage that #lCe'nos#0 is..?
+				Who knows... Maybe with this you may become the greatest archmage like #lCe'nos#0..?
 			</desc>
 		</talent>
 		<talent id="ExtraSummon"> <!-- AM2 -->
@@ -770,11 +808,13 @@
 			<desc>
 				"Obelisk is a good Ethereum generator" - tell this to anyone, they won't believe you at all.
 				It is terribly bulky, inefficient, and also has the strange property of sometimes forgetting that there was any fuel in it.
-				Well, it's good that such Stone-Age-Mage technologies are long gone in the Magitech era.
+				Well, it's good that such Stone-Age Mage technologies are long gone in the Magitech Era!
 				!d
 				This simple device is just a slightly modified (better) Obelisk, and works exactly the same, with a couple of exceptions:
 				!l
 				It can transform souls stored in #5Phylacteries#0 into Etherium;
+				!l
+				It can take #5Liquid Essence#0 from some containers other than bucket;
 				!l
 				It uses #5Mana focuses#0 to increase Etherium production instead of large structures;
 				!l
@@ -787,10 +827,10 @@
 		<block id="am2pg:etheriumSprinkler">
 			<name>Etherium Sprinkler</name>
 			<desc>
-				Receiving mana restoration as a by-product from an Obelisk is certainly cool, but a little tedious.
-				You need to find a way to charge Obelisk, and radius is still not the best.
+				Receiving Mana Restoration effect as a by-product from an Obelisk is certainly cool, but a little tedious.
+				You need to fuel up an Obelisk, and radius of effect is still not the best.
 				So it was a great idea to create a special device that, although it slowly consumes Etherium, sprays mana in a wide area around, giving out various buffs depending on the type of Etherium.
-				!l
+				!d
 				Range can be modified via inserting #5Lesser/Standard/Greater focuses#0;
 				#5Mana focuses#0 can be used to decrease costs;
 				#5Charge focuses#0 can be used to increase incoming charge.
@@ -800,17 +840,18 @@
 		<block id="am2pg:etheriumCondenser">
 			<name>Etherium Condenser</name>
 			<desc>
-				#5Liquid Etherium#0 is one of the best sources of Etherium, and can be easily found in huge amounts in the Overworld.
+				#5Liquid Etherium#0 is one of the best sources of Etherium Power, and can be easily found in huge amounts in the Overworld.
 				You have to be a complete nutcase to think of reversing the process of splitting #5Liquid Ethereum#0 into energy.
+				!l
 				What for, and most importantly - why? However, it is possible.
 				And since, with the proper degree of processing, #5Liquid Etherum#0 can produce simply crazy amounts of energy, then the energy required for its condensation is also quite considerable.
-				In the simplest case, you can use water. This is quite cheap, however, water has mediocre magical properties, so you will need quite a lot of it, since it evaporates abundantly in the process.
-				Perhaps if there are other liquids with extraordinary properties in your world, you can use them. For example, #4Blood#0 (or also known as #4Life Essence#0) would be much better.
 				!l
+				In the simplest case, you can use water - its cheap, however, water has below mediocre magical properties, so you will need quite a lot of it, since it evaporates abundantly in the process.
+				Perhaps if there are other liquids with extraordinary properties in your world, you can use them. For example, #4Blood#0 (or also known as #4Life Essence#0) would be much better.
+				!d
 				#5Lesser/Standard/Greater Focuses#0 can be used to increase amount of liquid in generation cycle;
 				#5Mana focuses#0 can be used to decrease Etherium costs per generation cycle;
 				#5Charge focuses#0 can be used to increase incoming charge.
-
 				!d
 				#4Don't even try#0 to close the Ethereum generation loop using an infinite water generator and Obelisk. Generating one bucket will require more Etherium than can be produced using #5Liquid Etherium bucket#0 in Obelisk, as
 				long as you don't use third-party mods, configs or bugs, at least.
@@ -820,17 +861,17 @@
 		<block id="am2pg:etheriumBattery">
 			<name>Etherium Battery</name>
 			<desc>
-				#5Ultimate#0 Humungousaur... Mana Battery!
+				#5Ultimate#0 Humungous... #5Mana Battery#0!
 				!l
-				More advanced technologies allow you to store more Ethereum of any type in a single block.
-				However, this comes at a cost: due to the uses of space manipulation and force fields for gaining more storage, any attempts of moving the battery without moving the exact space within the battery itself will result in a
-				permanent loss of Ethereum.
-				Also, regular Mana Batteries (as Items) can be used directly on this block to gain Etherium charge.
-				!l
-				#5Mana focuses#0 can be used to increase capacity, but I have no idea who this could be useful for;
-				#5Charge focuses#0 can be used to increase incoming charge and chargerate.
+				This battery allows you to store more Etherium of any type in a single block!
+				However, this comes at a cost: due to overuses of space manipulation and Etherium fields for gaining more storage, any attempts of moving the battery without moving the exact space within the battery itself will result in a
+				permanent loss of all stored Etherium.
+				Also, regular #5Mana Batteries#0 (as Items) can be used directly on this block to gain Etherium charge, alongside with #5Etherium Crystals#0.
+				!d
+				#5Mana focuses#0 can be used to increase capacity, but I have no idea why anyone would want this;
+				#5Charge focuses#0 can be used to increase incoming charge and charge rate.
 			</desc>
-			<relatedEntries>manafocus,chargefocus</relatedEntries>
+			<relatedEntries>manafocus,chargefocus,etheriumCrystal</relatedEntries>
 		</block>
 		<block id="am2pg:etheriumOvercharger">
 			<name>Etherium Overcharger</name>
@@ -841,11 +882,12 @@
 				!l
 				Where is all my Etherium????
 				!d
-				Tired of waiting 666 hours for the Etherium from Mana Battery to finally be absorbed by the Crafting Altar? Me too!
-				This device is a supercharger - it will charge almost any Etherium-powered device that is facing towards it immediately.
-				And it also has another useful property - it can charge devices beyond their capacity, but only if #5Lesser/Standard/Greater Focuses#0 is installed.
-				However, it will require some extra Etherium, you can think of it as a losses.
+				Tired of waiting 666+ hours for the Etherium from Mana Battery to finally be absorbed by the Crafting Altar? Me too!
 				!l
+				This device will charge almost any Etherium-powered device it faces almost immediately!
+				And it also has another useful property - it can charge devices beyond their maximum capacity, but only if #5Lesser/Standard/Greater Focuses#0 is installed.
+				However, it will require some extra Etherium, you can think of it as a losses.
+				!d
 				#5Mana focuses#0 can be used to decrease losses;
 				!l
 				#5Charge focuses#0 can be used to increase incoming charge (for what? it's already way big).
@@ -857,16 +899,17 @@
 		<block id="am2pg:etheriumOscillator">
 			<name>Etherium Oscillator</name>
 			<desc>
-				Well, the time has come to tell you the truth: all Etherium powers is one way or another of the same nature.
-				Well, more precisely, almost the same.
-				There are still some differences, but they manifest themselves only in the vibration density of the generating fields.
-				What then prevents us from changing this density?
-				Generally speaking, nothing, that's exactly what this device does.
-				And, although it is obvious that when the density changes, the volume of Etherium powers will change, you should also not forget that the process is not free, and also imperfect (there are losses).
+				The time has come to learn the truth: all Etherium Power Types shares similar wavy nature. Not a big revelation, eh?
 				!l
-				#5$Item Focus#0 will activate capacity-ignore mode which will result in losses associated with excess capacity. However, without this, some transformations simply won't work;
+				There are some differences in presentation, but they manifest themselves by vibrations.
+				!d
+				Etherium Oscillator changes input Etherium Power Type into output Type by resonating with set frequencies, although it slightly change density of energy. As a result, volume also changes, thus amounts will rarely be same.
+				!l
+				You should also not forget that the process itself imperfect and implies some losses.
+				!d
+				#5$Item Focus#0 will activate capacity-ignore mode which will result in losses associated with excess capacity. However, without this, some transformations may simply won't work;
 				#5Lesser/Standard/Greater Focuses#0 increases overall device capacity.
-				#5Mana focuses#0 can be used to properly concentrate Etherium, which will lead to a reduction in losses;
+				#5Mana focuses#0 can be used to properly compress Etherium, which will reduce losses;
 				#5Charge focuses#0 can be used to increase incoming charge and speed up the process.
 			</desc>
 			<relatedEntries>item_focus,manafocus,chargefocus,lesserfocus,standardfocus,greaterfocus</relatedEntries>
@@ -1195,18 +1238,44 @@
 			<subitem id="tornSpace_overview">
 				<name>Torn Space</name>
 				<desc>
-					[WIP LORE] Lore is upcoming in next update... I hope so...
+					[WIP LORE]
+					!l
+					Ritual is basically useless in a way of progression.
 				</desc>
 				<relatedEntries>wizardChalk,warding_candle</relatedEntries>
 				<trigger>tornSpace</trigger>
 			</subitem>
-			<subitem id="breakthrough_overview">
-				<name>Breakthrough</name>
+			<subitem id="etheriumInjection_overview">
+				<name>Etherium Injection</name>
 				<desc>
-					[WIP LORE] Open chakras idk...
+					It's not a hard guess that #5Liquid Etherium#0 holds far more arcane secrets than meet the eye.
+					!l
+					Ultimately, it was because of that liquid that I possess my magical knowledge and skills, and the time has come to harness its power to expand my own potential.
+					!l
+					I shall destroy my feeble magical channels and shatter my inner magic source.
+					!l
+					I will infuse myself with some reagents and liquid etherium to reconstruct a far more perfect magic circulation system.
+					!l
+					But if my mana manipulation ability is not enough, ritual will surely fail and left me with no magical powers at all.
 				</desc>
 				<relatedEntries>wizardChalk,warding_candle</relatedEntries>
-				<trigger>breakthrough</trigger>
+				<trigger>etheriumInjection</trigger>
+			</subitem>
+			<subitem id="etheriumAscension_overview">
+				<name>Etherium Ascension</name>
+				<desc>
+					Once my mana manipulation ability reached it's peak, I shall ascend my very soul with magic.
+					!p
+					Do the impossible! See the invisible!
+					!l
+					Row! Row! Fight the power!
+					!l
+					Touch the untoucheable! Break the unbreakable!
+					!l
+					Row! Row! Fight the power!
+				</desc>
+				<relatedEntries>wizardChalk,warding_candle</relatedEntries>
+				<trigger>etheriumAscension</trigger>
 			</subitem>
 			<subitem id="target_overview">
 				<name>Bind Ender Mark</name>
@@ -1221,7 +1290,9 @@
 				<desc>
 					#8Suggested by yaggod.#0
 					!l
-					Summons Moonstone meteorite. Ritual must be preformed in End, and some entity must be sacrificed.
+					Summons Moonstone meteorite.
+					!l
+					Ritual must be preformed in the #5End dimension#0, some entity must be sacrificed.
 				</desc>
 				<relatedEntries>wizardChalk,warding_candle,itemOre@7</relatedEntries>
 				<trigger>impactEvent</trigger>
